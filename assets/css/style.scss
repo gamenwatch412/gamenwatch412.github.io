@@ -1,0 +1,280 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* =========================================
+   Genshin Funkin' - Website Theme
+   ========================================= */
+
+@font-face {
+    font-family: "Genshin";
+    src: url("../fonts/zh-cn.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Color palette */
+
+:root {
+    --background: #1C1C22;
+    --text-color: #D3BC8E;
+    --highlight: #F0DDB4;
+    --table-header: #2A292F;
+    --table-row: #222228;
+    --table-hover: #302D2C;
+    --border-color: #49443B;
+    --muted-color: #A69A83;
+}
+
+/* Main page */
+
+html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+    background-color: var(--background);
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text-color);
+    font-family: "Genshin", Georgia, serif;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* Content container */
+
+.container-lg,
+.markdown-body {
+    max-width: 1100px !important;
+    margin: 0 auto;
+    background-color: transparent;
+    color: var(--text-color);
+    font-family: "Genshin", Georgia, serif;
+}
+
+.markdown-body {
+    padding: 40px 24px;
+}
+
+/* Headings */
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4,
+.markdown-body h5,
+.markdown-body h6 {
+    color: var(--text-color);
+    font-family: "Genshin", Georgia, serif;
+    font-weight: normal;
+    border-bottom-color: var(--border-color);
+}
+
+.markdown-body h1 {
+    text-align: center;
+    font-size: 36px;
+    padding-bottom: 24px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.markdown-body h2 {
+    font-size: 26px;
+    margin-top: 40px;
+    padding-bottom: 12px;
+}
+
+.markdown-body h3 {
+    font-size: 21px;
+}
+
+/* Text */
+
+.markdown-body p,
+.markdown-body li,
+.markdown-body strong,
+.markdown-body em {
+    color: var(--text-color);
+}
+
+.markdown-body p {
+    margin-bottom: 20px;
+}
+
+/* Hyperlinks */
+
+a,
+.markdown-body a {
+    color: var(--highlight);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover,
+.markdown-body a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+/* Credit tables */
+
+.markdown-body table {
+    display: table;
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0 32px;
+    color: var(--text-color);
+    font-size: 14px;
+}
+
+.markdown-body table th {
+    background-color: var(--table-header);
+    color: var(--highlight);
+    font-weight: normal;
+    text-align: left;
+    padding: 15px;
+    border: 1px solid var(--border-color);
+}
+
+.markdown-body table td {
+    background-color: transparent;
+    padding: 12px 15px;
+    border: 1px solid var(--border-color);
+    vertical-align: middle;
+}
+
+.markdown-body table tr {
+    background-color: var(--background);
+    border-color: var(--border-color);
+    transition: background-color 0.2s ease;
+}
+
+.markdown-body table tr:nth-child(2n) {
+    background-color: var(--table-row);
+}
+
+.markdown-body table tbody tr:hover {
+    background-color: var(--table-hover);
+}
+
+.markdown-body table td:first-child {
+    color: var(--highlight);
+}
+
+.markdown-body table td:last-child {
+    white-space: nowrap;
+}
+
+/* Decorative section dividers */
+
+.markdown-body hr {
+    position: relative;
+    height: 1px;
+    margin: 45px 0;
+    padding: 0;
+    background-color: var(--border-color);
+    border: none;
+    overflow: visible;
+}
+
+.markdown-body hr::after {
+    content: "\25C6";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    padding: 0 15px;
+    color: var(--text-color);
+    background-color: var(--background);
+    font-size: 12px;
+}
+
+/* Blockquotes */
+
+.markdown-body blockquote {
+    color: var(--muted-color);
+    border-left: 3px solid var(--text-color);
+    background-color: var(--table-row);
+    padding: 12px 20px;
+}
+
+/* GitHub footer */
+
+.footer,
+footer {
+    color: var(--muted-color);
+    border-color: var(--border-color) !important;
+}
+
+.text-gray,
+.color-fg-muted {
+    color: var(--muted-color) !important;
+}
+
+.border-gray-light,
+.border-bottom,
+.border-top {
+    border-color: var(--border-color) !important;
+}
+
+/* Text selection */
+
+::selection {
+    background-color: var(--text-color);
+    color: var(--background);
+}
+
+/* Custom scrollbar */
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #665D4E;
+    border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--text-color);
+}
+
+/* Mobile compatibility */
+
+@media screen and (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+
+    .markdown-body {
+        padding: 20px 12px;
+    }
+
+    .markdown-body h1 {
+        font-size: 26px;
+    }
+
+    .markdown-body h2 {
+        font-size: 22px;
+    }
+
+    .markdown-body table {
+        display: block;
+        overflow-x: auto;
+        font-size: 12px;
+    }
+
+    .markdown-body table th,
+    .markdown-body table td {
+        padding: 10px;
+    }
+}
