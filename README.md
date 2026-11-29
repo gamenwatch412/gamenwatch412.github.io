@@ -1,5 +1,3 @@
-# Genshin Funkin' | Credits & Attributions
-
 An official archive of credits and attributions for Genshin Funkin', documenting all collaborators, creative contributions, third-party assets, music, media, and their corresponding original sources.
 
 This project would not have been possible without the creativity, talent, and dedication of the individuals and communities listed below.
